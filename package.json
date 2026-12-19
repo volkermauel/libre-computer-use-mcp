@@ -1,0 +1,20 @@
+{
+  "name": "libre-computer-use-mcp",
+  "version": "0.1.0",
+  "private": true,
+  "type": "module",
+  "bin": {
+    "libre-computer-use-mcp": "./dist/libre-computer-use-mcp"
+  },
+  "scripts": {
+    "typecheck": "tsc --noEmit",
+    "test": "bun test",
+    "build:linux": "bun build src/index.ts --compile --outfile dist/libre-computer-use-mcp",
+    "build:windows": "bun build src/index.ts --compile --target=bun-windows-x64 --outfile dist/libre-computer-use-mcp.exe",
+    "lint": "tsc --noEmit"
+  },
+  "devDependencies": {
+    "@types/bun": "latest",
+    "typescript": "^6.0.3"
+  }
+}
